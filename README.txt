@@ -1,6 +1,6 @@
 # SafeBoost // Ultra-Light OS, Steam & Engine Optimizer (< 15 MB RAM)
 
-![SafeBoost Interface](preview.png)
+<img src="preview.png" alt="SafeBoost Interface" width="760">
 
 **SafeBoost** is a lightweight, open-source Windows utility and game launcher built in Python. Designed to eliminate micro-stutters, protect GPU longevity, and optimize game engines (Unreal Engine 4/5 & Source 2) **without modifying protected game files or triggering anti-cheat bans (100% VAC / FACEIT Safe)**.
 
